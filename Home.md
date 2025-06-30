@@ -8,8 +8,8 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 [Explicación del proyecto](/Proyecto.md)
 
-[Explicación del proyecto](/Arquitectura.md)
+[Arquitectura del proyecto](/Arquitectura.md)
 
-[Explicación del proyecto](/Correcion_errores.md)
+[Correciones del proyecto](/Correcion_errores.md)
 
-[Explicación del proyecto](/Conclusion.md)
+[Conclucion del proyecto](/Conclusion.md)
